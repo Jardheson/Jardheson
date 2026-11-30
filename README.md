@@ -19,6 +19,9 @@ Desenvolvo aplicações web e APIs REST, com foco em código limpo, testes e mel
 <a href="mailto:jardheson@gmail.com">
   <img src="https://img.shields.io/badge/E--mail-jardheson%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
 </a>
+<a href="https://drive.google.com/file/d/16WqWxhK-epIK2bAPt4zMzY03pV_RBqG3/view?usp=sharing">
+  <img src="https://img.shields.io/badge/V%C3%ADdeo-Assistir-7c3aed?style=for-the-badge&logo=googledrive&logoColor=white" alt="Assistir ao vídeo" />
+</a>
 
 </div>
 
@@ -68,7 +71,8 @@ Desenvolvimento e consumo de APIs REST e utilização de bancos de dados SQL.
 **Pós-graduação em Ciência de Dados e Inteligência Artificial**<br/>
 **Pós-graduação em Desenvolvimento para Dispositivos Móveis**<br/>
 **Análise e Desenvolvimento de Sistemas**<br/>
-**Gestão Empresarial**
+**Gestão Empresarial**<br/>
+**Qualificação Profissional em Nível Tecnológico de Analista de Suporte Técnico**
 
 </div>
 
