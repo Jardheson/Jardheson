@@ -179,7 +179,7 @@ English for IT: Describing and Comparing
 
 **[marketplace-modular](https://github.com/Jardheson/marketplace-modular)** — Marketplace como monolito modular (catálogo, pedidos e pagamentos) em Node.js + TypeScript. Projeto Final Full Cycle Módulo 4.<br/>
 **[marketplace-web](https://github.com/Jardheson/marketplace-web)** — Interface web do marketplace MERX, em TypeScript.<br/>
-**[GlobePlay](https://github.com/Jardheson/GlobePlay)** — Plataforma de streaming com Next.js para assistir a TV, filmes, músicas, séries e novelas em um único lugar.<br/>
+**[GlobePlay](https://github.com/Jardheson/GlobePlay)** — Uma plataforma de streaming moderna construída com Next.js que permite aos usuários assistir a TV, filmes, músicas, séries e novelas em um único lugar.<br/>
 **[Digital-Store](https://github.com/Jardheson/Digital-Store)** — A Loja Digital é uma plataforma de e-commerce moderna, robusta e escalável, desenvolvida como uma Progressive Web Application (PWA).<br/>
 **[MedClinic-API](https://github.com/Jardheson/MedClinic-API)** — API REST em Node.js, TypeScript, Express, TypeORM e PostgreSQL para a Etapa 2 da MedClinic, com autenticação JWT, RBAC, pacientes, médicos, escala, calendário, consultas e prontuário.<br/>
 **[Refatora-o-de-Pedidos](https://github.com/Jardheson/Refatora-o-de-Pedidos)** — Refatoração com padrão Strategy, eliminação de Flag Arguments, separação SRP e testes com Vitest.
