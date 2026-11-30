@@ -43,8 +43,9 @@ Perfil orientado à resolução de problemas, colaboração e melhoria contínua
 ## Experiência Profissional
 
 **Sistema FIEC** — Desenvolvedor Full Stack (Estágio) · `Mai/2026 – Atual`<br/>
-Desenvolvimento e manutenção de sistemas, criação e integração de APIs REST.<br/>
-Documentação técnica, testes, validações e integração de dados.<br/>
+Desenvolvimento e manutenção de sistemas, com criação e integração de APIs REST e integração de dados.<br/>
+Participação na análise e implementação de soluções, correção de problemas e evolução dos sistemas.<br/>
+Documentação técnica, testes e validações para apoiar a qualidade das entregas.<br/>
 Versionamento com Git e suporte a usuários.
 
 <br/>
