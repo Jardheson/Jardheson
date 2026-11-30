@@ -62,13 +62,13 @@ Desenvolvimento e consumo de APIs REST e utilização de bancos de dados SQL.
 
 ## Formação Acadêmica
 
-**Bacharelado em Engenharia de Software** — Estácio · conclusão prevista Dez/2027 (EAD)<br/>
-**Pós-graduação em Engenharia de Software com Métodos Ágeis** — Faculdade Líbano<br/>
-**Pós-graduação em DevOps** — Faculdade Líbano<br/>
-**Pós-graduação em Ciência de Dados e Inteligência Artificial** — Faculdade Líbano<br/>
-**Pós-graduação em Desenvolvimento para Dispositivos Móveis** — Estácio<br/>
-**Análise e Desenvolvimento de Sistemas** — UNOPAR<br/>
-**Gestão Empresarial** — IEST
+**Bacharelado em Engenharia de Software** — conclusão prevista Dez/2027 (EAD)<br/>
+**Pós-graduação em Engenharia de Software com Métodos Ágeis**<br/>
+**Pós-graduação em DevOps**<br/>
+**Pós-graduação em Ciência de Dados e Inteligência Artificial**<br/>
+**Pós-graduação em Desenvolvimento para Dispositivos Móveis**<br/>
+**Análise e Desenvolvimento de Sistemas**<br/>
+**Gestão Empresarial**
 
 </div>
 
